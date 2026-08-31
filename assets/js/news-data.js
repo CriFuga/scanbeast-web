@@ -12,6 +12,16 @@
  */
 window.SCANBEAST_NEWS = [
   {
+    ver: "2.0.39",
+    date: "21 Aug 2026",
+    title: "Favourites, fixed properly",
+    items: [
+      "Marking a beast as favourite now really pins it on top of the lists, in the bestiary and in the champion picker. It was doing the exact opposite and sending them to the bottom.",
+      "Sorting by HP, attack or speed reorders the list straight away when you switch stat, and the heart is gold and no longer sits over the beast artwork."
+    ],
+    tags: ["Bestiary", "Fix"]
+  },
+  {
     ver: "2.0.38",
     date: "21 Aug 2026",
     title: "Favourite beasts, clearer icons",
