@@ -12,6 +12,16 @@
  */
 window.SCANBEAST_NEWS = [
   {
+    ver: "2.0.44",
+    date: "17 Dec 2026",
+    title: "A rare crash, fixed",
+    items: [
+      "Fixed a rare crash that could suddenly close the game. The coloured glow around the beast on its card is now drawn in a much lighter way, and the icons across the app are lighter too.",
+      "Beast names now follow the game's language whenever the product has a translation on Open Food Facts."
+    ],
+    tags: ["Fixes", "Scanning"]
+  },
+  {
     ver: "2.0.43",
     date: "3 Nov 2026",
     title: "A clear warning when you are offline",
