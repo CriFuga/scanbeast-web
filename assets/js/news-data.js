@@ -12,6 +12,52 @@
  */
 window.SCANBEAST_NEWS = [
   {
+    ver: "2.0.43",
+    date: "3 Nov 2026",
+    title: "A clear warning when you are offline",
+    items: [
+      "Starting the game with no connection now shows the warning straight away. Before, you got in and nothing worked, with nothing on screen to say why.",
+      "The RETRY button really checks the network again, instead of letting you through anyway."
+    ],
+    tags: ["Online", "Fixes"]
+  },
+  {
+    ver: "2.0.42",
+    date: "2 Nov 2026",
+    title: "Three more small fixes",
+    items: [
+      "Using an item in battle now shows its name above your beast. 2.0.41 promised this and missed the real cause — this time it works.",
+      "In chat, tapping the messages really closes the keyboard.",
+      "The evolution sound menu, in Settings under Audio, is no longer a stray white box in the middle of the dark theme."
+    ],
+    tags: ["Fixes", "Polish"]
+  },
+  {
+    ver: "2.0.41",
+    date: "1 Nov 2026",
+    title: "Fixes from the live build",
+    items: [
+      "When you reply to a private message, the quoted line is no longer covered by the input field.",
+      "Opening your own clan from the DISCOVER list shows its card, not a request to join it.",
+      "Members in the clan card show their real level, not the one they had on the day they joined.",
+      "In battle the HP bar pulses again below 25%, and in the shop the \"Don't ask me again\" box no longer sits on top of its label."
+    ],
+    tags: ["Clans", "Fixes"]
+  },
+  {
+    ver: "2.0.40",
+    date: "1 Nov 2026",
+    title: "A way out of battle, and a look inside clans",
+    items: [
+      "You can now leave a fight: an X sits at the top of the battle screen, and the Android back key no longer closes the app outright. Where leaving would lose something, a second tap within two seconds confirms it.",
+      "In the clan DISCOVER list, tap a clan to see its card — members and their levels — before asking to join.",
+      "The Season Pass and the missions show every tier's reward up front, not only once you have already won it. The next tier glows gold, and each mission tab shows the time left until the next reset.",
+      "The beast card has been redrawn: HP is green and attack orange, so the two finally look different, the stat bars match the range stats really fall in, and the lore is easier to read.",
+      "The home menu now slides in from the right, lists show placeholder rows while they load, and the app scrolls more smoothly while using less memory."
+    ],
+    tags: ["Battle", "Clans", "Polish"]
+  },
+  {
     ver: "2.0.39",
     date: "21 Aug 2026",
     title: "Favourites, fixed properly",
